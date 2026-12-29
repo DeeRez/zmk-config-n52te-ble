@@ -173,7 +173,7 @@
     <li><strong><code>B+</code> (Top-Right Pad):</strong> Solder to <strong>SPDT Switch middle pin (<code>COM</code>)</strong>; connect outer <strong><code>ON</code></strong> pin to <strong>LiPo Battery <code>+</code> (Red)</strong> (leave <code>OFF</code> pin empty).</li>
   </ul>
   <div class="callout">
-    <strong>Battery &amp; LED Safety:</strong> Leave the backside <code>BOOST</code> jumper open for &le; 500mAh batteries (charges at 100mA). Add a <strong>330&Omega; series resistor</strong> on each 3.3V slim layer LED (unless pre-resisted), and keep Main LED PWM &le; 1 kHz on NFC1 (<code>009</code>).
+    <strong>Battery &amp; LED Safety:</strong> Leave the backside <code>BOOST</code> jumper open for &le; 500mAh batteries (charges at 100mA). Add a <strong>330&Omega; series resistor</strong> on each 3.3V slim layer LED (unless pre-resisted), and run Main LED PWM (500 Hz) on standard high-drive GPIO <code>031</code>.
   </div>
 </div>
 
@@ -187,8 +187,8 @@
 
   <table>
     <tr><th>Layer &amp; LED Indicator</th><th>Matrix (PCB 1)</th><th>Thumb &amp; Extras (PCB 2, 3, 4)</th></tr>
-    <tr><td><strong>Layer 0: Gaming</strong><br><span class="note">LED 1 (<code>107</code>) ON</span></td><td><strong>R1:</strong> <code>Tab, Q, W, E, R</code> &bull; <strong>R2:</strong> <code>LShift, A, S, D, F</code> &bull; <strong>R3:</strong> <code>LCtrl, Z, X, C</code></td><td><strong>D-Pad:</strong> Arrows &bull; <strong><code>BTN5</code> (<code>111</code>):</strong> Hold L1 &bull; <strong>MB3 (<code>031</code>):</strong> <code>&amp;mkp MB3</code> &bull; <strong>Btn 15 (<code>010</code>):</strong> <code>Space</code></td></tr>
-    <tr><td><strong>Layer 1: Function</strong><br><span class="note">LED 2 (<code>102</code>) ON</span></td><td><strong>R1:</strong> <code>Esc, 1–4</code> &bull; <strong>R2:</strong> <code>Tab, 5–8</code> &bull; <strong>R3:</strong> <code>LAlt, G, V, B</code></td><td><strong>D-Pad:</strong> <code>BT_PRV</code> (U), <code>BT_CLR</code> (L), <code>BT_NXT</code> (D), <code>Enter</code> (R) &bull; <strong>MB3 (<code>031</code>):</strong> <code>&amp;studio_unlock</code></td></tr>
+    <tr><td><strong>Layer 0: Gaming</strong><br><span class="note">LED 1 (<code>107</code>) ON</span></td><td><strong>R1:</strong> <code>Tab, Q, W, E, R</code> &bull; <strong>R2:</strong> <code>LShift, A, S, D, F</code> &bull; <strong>R3:</strong> <code>LCtrl, Z, X, C</code></td><td><strong>D-Pad:</strong> Arrows &bull; <strong><code>BTN5</code> (<code>111</code>):</strong> Hold L1 &bull; <strong>MB3 (<code>009</code>):</strong> <code>&amp;mkp MB3</code> &bull; <strong>Btn 15 (<code>010</code>):</strong> <code>Space</code></td></tr>
+    <tr><td><strong>Layer 1: Function</strong><br><span class="note">LED 2 (<code>102</code>) ON</span></td><td><strong>R1:</strong> <code>Esc, 1–4</code> &bull; <strong>R2:</strong> <code>Tab, 5–8</code> &bull; <strong>R3:</strong> <code>LAlt, G, V, B</code></td><td><strong>D-Pad:</strong> <code>BT_PRV</code> (U), <code>BT_CLR</code> (L), <code>BT_NXT</code> (D), <code>Enter</code> (R) &bull; <strong>MB3 (<code>009</code>):</strong> <code>&amp;studio_unlock</code></td></tr>
     <tr><td><strong>Layer 2 &amp; Layer 3</strong><br><span class="note">LED 3 (<code>101</code>) ON for L2</span></td><td colspan="2"><code>extra_1</code> (Layer 2) &amp; <code>extra_2</code> (Layer 3) reserved blank slots for live profile customization in ZMK Studio.</td></tr>
   </table>
 </div>
@@ -200,7 +200,7 @@
     <li><strong>Repo &amp; Build:</strong> <a href="https://github.com/DeeRez/zmk-config-n52te-ble">https://github.com/DeeRez/zmk-config-n52te-ble</a></li>    
     <li><strong>Flashing:</strong> Download <code>firmware.zip</code> from <strong>Actions</strong> &rarr; extract <code>.uf2</code> &rarr; double-tap <code>RST</code> to <code>GND</code> &rarr; drop onto <code>NICENANO</code>.</li>
     <li><strong>Battery &amp; Layer LEDs:</strong> Onboard charging LED stays <strong>off</strong> on battery (lights red only while charging, turns off at 4.2V). Layer indicator LEDs use <strong>330&Omega; resistors</strong> on pads <code>107</code> (L0), <code>102</code> (L1), and <code>101</code> (L2).</li>
-    <li><strong>ZMK Studio:</strong> Plug in USB-C, open <a href="https://zmk.studio" target="_blank"><code>zmk.studio</code></a>, hold <code>BTN5 + Mouse Btn 3</code> (<code>111 + 031</code>) to unlock, edit keys, and click <strong>Save</strong>.</li>
+    <li><strong>ZMK Studio:</strong> Plug in USB-C, open <a href="https://zmk.studio" target="_blank"><code>zmk.studio</code></a>, hold <code>BTN5 + Mouse Btn 3</code> (<code>111 + 009</code>) to unlock, edit keys, and click <strong>Save</strong>.</li>
     <li><strong>BLE Reconnect Fix:</strong> Unplug USB-C and cycle power switch <strong>OFF/ON</strong> (or remove device in Windows, press <code>BTN5 + D-Pad Left</code>, and re-pair).</li>
   </ul>
 </div>
