@@ -16,14 +16,14 @@ Custom wireless (BLE) and USB-C ZMK firmware configuration for a **Belkin n52te*
   PCB 3: Scroll B ──┤ 008               GND ├───┬─► PCB 3: All GND (Encoder C + Mouse Btn 3)
   PCB 3/4: GND ─────┤ GND               RST ├── │   (Empty)
   LEDs: All GND (-) ┤ GND               VCC ├───┼─► [PCB 1 LED Switch] ─► PCB 1 Main LED (+)
-  PCB 1: Pin 1 (R1) ┤ 017               031 ├───┼─► PCB 3: Mouse Button 3
+  PCB 1: Pin 1 (R1) ┤ 017               031 ├───┼─► PCB 1 Main LED: PWM Control (500 Hz)
   PCB 1: Pin 2 (R2) ┤ 020               029 ├───┼─► PCB 2: D-Pad UP
   PCB 1: Pin 3 (R3) ┤ 022               002 ├───┼─► PCB 2: D-Pad LEFT
   PCB 1: Pin 4 (C1) ┤ 024               115 ├───┼─► PCB 2: D-Pad DOWN
   PCB 1: Pin 5 (C2) ┤ 100               113 ├───┼─► PCB 2: D-Pad RIGHT
   PCB 1: Pin 6 (C3) ┤ 011               111 ├───┼─► PCB 2: BTN5 (Layer Shift)
   PCB 1: Pin 7 (C4) ┤ 104               010 ├───┼─► PCB 4: Button 15 (Space)
-  PCB 1: Pin 8 (C5) ┤ 106               009 ├───┼─► PCB 1 Main LED: PWM Control (500 Hz)
+  PCB 1: Pin 8 (C5) ┤ 106               009 ├───┼─► PCB 3: Mouse Button 3
                     │     [101] [102] [107] │   │
                     └──────┼─────┼─────┼────┘   └─► PCB 2 & 4: All GND
                            │     │     │
