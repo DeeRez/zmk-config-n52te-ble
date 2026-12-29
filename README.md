@@ -23,7 +23,7 @@ Custom wireless (BLE) and USB-C ZMK firmware configuration for a **Belkin n52te*
   PCB 1: Pin 5 (C2) ┤ 100               113 ├───┼─► PCB 2: D-Pad RIGHT
   PCB 1: Pin 6 (C3) ┤ 011               111 ├───┼─► PCB 2: BTN5 (Layer Shift)
   PCB 1: Pin 7 (C4) ┤ 104               010 ├───┼─► PCB 4: Button 15 (Space)
-  PCB 1: Pin 8 (C5) ┤ 106               009 ├───┼─► PCB 3: Mouse Button 3
+  PCB 1: Pin 8 (C5) ┤ 106               009 ├───┼─► PCB 3: Scroll Wheel Button
                     │     [101] [102] [107] │   │
                     └──────┼─────┼─────┼────┘   └─► PCB 2 & 4: All GND
                            │     │     │
@@ -68,4 +68,4 @@ Custom wireless (BLE) and USB-C ZMK firmware configuration for a **Belkin n52te*
   * **Matrix:** `Esc, 1–4` / `Tab, 5–8` / `LAlt, G, V, B`
   * **Thumb & Extras:** D-Pad = `&bt BT_PRV` (Up), `&bt BT_CLR` (Left), `&bt BT_NXT` (Down), `Enter` (Right); Mouse Btn 3 (`031`) = `&studio_unlock`; Button 15 (`010`) = `&trans`; Scroll = **Synced Brightness +/- (5% increments)** across PCB 1 and the active Layer LED
 * **Idle & Deep Sleep Timers:** All 4 PWM LEDs turn off automatically after **2 minutes and 59 seconds** (`179,000 ms`) of inactivity and wake on keypress; full deep sleep engages at **3 minutes** (`180,000 ms`).
-* **ZMK Studio Unlock:** Connect via USB-C, open [ZMK Studio](https://zmk.studio), and hold **`BTN5` + `Mouse Btn 3`** (`111 + 031`).
+* **ZMK Studio Unlock:** Connect via USB-C, open [ZMK Studio](https://zmk.studio), and hold **`BTN5` + `Scroll Wheel Button`** (`111 + 031`).
