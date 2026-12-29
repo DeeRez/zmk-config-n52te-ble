@@ -1,0 +1,6 @@
+if SHIELD_BELKIN_N52TE
+
+config ZMK_KEYBOARD_NAME
+    default "Belkin n52ble"
+
+endif

@@ -1,0 +1,11 @@
+description: Synchronized 4-channel PWM LED brightness adjustment behavior
+
+compatible: "zmk,behavior-synced-brightness"
+
+include: zero_param.yaml
+
+properties:
+  step:
+    type: int
+    required: true
+    description: Brightness percentage step per activation (e.g., 5 or -5)
